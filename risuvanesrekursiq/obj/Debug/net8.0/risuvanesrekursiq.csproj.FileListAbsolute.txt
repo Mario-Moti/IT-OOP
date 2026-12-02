@@ -1,0 +1,14 @@
+C:\Users\mario\source\repos\novkurs\risuvanesrekursiq\bin\Debug\net8.0\risuvanesrekursiq.exe
+C:\Users\mario\source\repos\novkurs\risuvanesrekursiq\bin\Debug\net8.0\risuvanesrekursiq.deps.json
+C:\Users\mario\source\repos\novkurs\risuvanesrekursiq\bin\Debug\net8.0\risuvanesrekursiq.runtimeconfig.json
+C:\Users\mario\source\repos\novkurs\risuvanesrekursiq\bin\Debug\net8.0\risuvanesrekursiq.dll
+C:\Users\mario\source\repos\novkurs\risuvanesrekursiq\bin\Debug\net8.0\risuvanesrekursiq.pdb
+C:\Users\mario\source\repos\novkurs\risuvanesrekursiq\obj\Debug\net8.0\risuvanesrekursiq.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mario\source\repos\novkurs\risuvanesrekursiq\obj\Debug\net8.0\risuvanesrekursiq.AssemblyInfoInputs.cache
+C:\Users\mario\source\repos\novkurs\risuvanesrekursiq\obj\Debug\net8.0\risuvanesrekursiq.AssemblyInfo.cs
+C:\Users\mario\source\repos\novkurs\risuvanesrekursiq\obj\Debug\net8.0\risuvanesrekursiq.csproj.CoreCompileInputs.cache
+C:\Users\mario\source\repos\novkurs\risuvanesrekursiq\obj\Debug\net8.0\risuvanesrekursiq.dll
+C:\Users\mario\source\repos\novkurs\risuvanesrekursiq\obj\Debug\net8.0\refint\risuvanesrekursiq.dll
+C:\Users\mario\source\repos\novkurs\risuvanesrekursiq\obj\Debug\net8.0\risuvanesrekursiq.pdb
+C:\Users\mario\source\repos\novkurs\risuvanesrekursiq\obj\Debug\net8.0\risuvanesrekursiq.genruntimeconfig.cache
+C:\Users\mario\source\repos\novkurs\risuvanesrekursiq\obj\Debug\net8.0\ref\risuvanesrekursiq.dll
