@@ -1,0 +1,8 @@
+C:\Users\mario\source\repos\classes\classes\bin\Debug\classes.exe.config
+C:\Users\mario\source\repos\classes\classes\bin\Debug\classes.exe
+C:\Users\mario\source\repos\classes\classes\bin\Debug\classes.pdb
+C:\Users\mario\source\repos\classes\classes\obj\Debug\classes.csproj.AssemblyReference.cache
+C:\Users\mario\source\repos\classes\classes\obj\Debug\classes.csproj.CoreCompileInputs.cache
+C:\Users\mario\source\repos\classes\classes\obj\Debug\classes.exe
+C:\Users\mario\source\repos\classes\classes\obj\Debug\classes.pdb
+C:\Users\mario\source\repos\classes\classes\obj\Debug\classes.exe.config
